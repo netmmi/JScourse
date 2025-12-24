@@ -1,10 +1,8 @@
-const city = {
-    name: 'My city',
-    population: 8000000
-  };
-  
-  city.name = 'Dzerzhinsk';    
-  city.country = 'RUSSIA';      
-  delete city.population;      
-  
-  console.log(city);
+const name = 'Ira';
+const age = 21;
+const userProfile = {
+  name,   
+  age,    
+  isStudent: true
+};
+console.log(userProfile);
