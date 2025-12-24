@@ -1,3 +1,3 @@
-let name = "Irk";
-let greeting = `Hello, ${name}!`;
-console.log(greeting);
+function sum(a, b) { return a + b; }
+
+const multiply = function(a, b) { return a * b; };
