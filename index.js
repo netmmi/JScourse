@@ -1,3 +1,8 @@
-const myObject = { x: 22, y: true, z: "ac" };
-Object.keys(myObject).forEach(key => console.log(key, myObject[key]));
-Object.values(myObject).forEach(value => console.log(value));
+const str = "abc";
+for (const letter of str) {
+  console.log(letter); // "a", "b", "c"
+}
+const arr = [true, 22, "ac"];
+for (const element of arr) {
+  console.log(element); // true, 10, "bc"
+}
